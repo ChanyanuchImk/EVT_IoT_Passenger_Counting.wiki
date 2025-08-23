@@ -10,8 +10,14 @@ Objectives: ฟังก์ชันในกลุ่มพนักงาน�
 3) ฟังก์ชันการแสดงจำนวนผู้โดยสารทั้งหมดภายในวันนั้น 
 4) ฟังก์ชันการส่งการแจ้งเตือนไปยังผู้ดูแลเมื่อมีผู้โดยสารมากเกินกำหนด เพื่อให้ผู้ดูแลสามารถจัดการปริมาณรถให้เหมาะสมกับจำนวนผู้โดยสาร ณ ขณะนั้น
 
-### **Initial Architecture**
+### **Initial Architecture**:
 <img width="427" height="186" alt="รูปภาพ1" src="https://github.com/user-attachments/assets/bbc164ad-263c-4aaf-abed-1405fc299e09" />
+
+**AWS Service:**
+- AWS IOT Core
+- AWS Lambda
+- AWS AppSync
+- Amazon DynamoDB
 
 ### Assumption & Constraints: 
 **Technical Constraints**
@@ -19,7 +25,7 @@ Objectives: ฟังก์ชันในกลุ่มพนักงาน�
 2) พัฒนาและปรับปรุง Model ด้วยภาษา Python และเก็บข้อมูลบนฐานข้อมูลประเภท Relational Database
 Project Constraints 
 1) ระยะเวลาในการพัฒนาซอฟต์แวร์ที่พร้อมใช้งาน คือ 13 สัปดาห์ และต้องส่งมอบภายในวันที่ 21 พฤศจิกายน 2568
-2)  จัดทำเป็น 2 Sprints โดย Sprint 1 เสร็จภายในวันที่ 19 กันยายน 2568 Sprint 2 เสร็จภายในวันที่ 24 ตุลาคม 2568
+2)  จัดทำเป็น 2 Sprints โดย _Sprint 1 เสร็จภายในวันที่ 19 กันยายน 2568_ _Sprint 2 เสร็จภายในวันที่ 24 ตุลาคม 2568_
 
 ### **Well-Architecture Diagram:**
 
