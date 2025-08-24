@@ -1,4 +1,4 @@
-## **ชื่อ EVT IoT Passenger Counting**
+## **ชื่อโปรเจค EVT IoT Passenger Counting**
 ### **รายชื่อสมาชิก**
 ชัญญานุช อิ่มเกิด 6609650277 (ChanyanuchImk)
 
