@@ -36,7 +36,7 @@
 **Technical Constraints**
 1) ต้องพัฒนาเป็น Web Application เพื่อแสดง Dashboard 
 2) พัฒนาและปรับปรุง Model ด้วยภาษา Python และเก็บข้อมูลบนฐานข้อมูลประเภท Relational Database
-Project Constraints 
+**Project Constraints **
 1) ระยะเวลาในการพัฒนาซอฟต์แวร์ที่พร้อมใช้งาน คือ 13 สัปดาห์ และต้องส่งมอบภายในวันที่ 21 พฤศจิกายน 2568
 2)  จัดทำเป็น 2 Sprints โดย _Sprint 1 เสร็จภายในวันที่ 19 กันยายน 2568_ _Sprint 2 เสร็จภายในวันที่ 24 ตุลาคม 2568_
 
