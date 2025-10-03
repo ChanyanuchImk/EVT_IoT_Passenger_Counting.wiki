@@ -17,7 +17,7 @@
 ### ช่วงเวลาที่ดำเนินการคือ 24 สิงหาคม พ.ศ. 2568 ถึง 28 กันยายน พ.ศ. 2568
 
 ### **AWS Architecture ที่ได้ออกแบบเอาไว้**
-<img width="1656" height="661" alt="CS361 drawio (6)" src="https://github.com/user-attachments/assets/d9c0ea71-b95e-44ec-91fe-0ae2feb78454" />
+<img width="1656" height="501" alt="CS361 drawio (6)" src="https://github.com/user-attachments/assets/d9c0ea71-b95e-44ec-91fe-0ae2feb78454" />
 
 
 ### **S – Situation**
