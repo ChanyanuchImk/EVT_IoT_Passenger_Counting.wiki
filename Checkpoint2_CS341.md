@@ -28,5 +28,18 @@
 }
 ซึ่งถ้าการ Transform มีการผิดพลาด ระบบจะไม่คัดลอกรูปที่ทำการ Transform ผิดพลาด ไปใส่ไว้ในโฟลเดอร์ที่จัดเก็บรูปที่ Transform เรียบร้อยแล้ว
 
+
+ภาพแสดงรูปภายใน S3 Bucket ในโฟลเดอร์ processed/ ซึ่งเป็นโฟลเดอร์ที่เก็บรูปที่ถูก Transform เอาไว้
+
+<img width="640" height="380" alt="image" src="https://github.com/user-attachments/assets/439fcf9f-ec24-48fb-b571-7c895afd4b76" />
+
+
+ตัวอย่างไฟล์ JSON ที่ถูกจัดเก็บไว้ใน S3 Bucket ในโฟลเดอร์ validation/
+
+<img width="640" height="380" alt="image" src="https://github.com/user-attachments/assets/e89320b0-c23e-47dd-9393-44185ace3824" />
+
+
+<img width="640" height="380" alt="image" src="https://github.com/user-attachments/assets/237c9c5a-3a88-4a9a-9573-efa315445601" />
+
 ### **Challenges and Solutions**
 ปัญหาที่พบในระหว่างการทำงาน คือ ข้อจำกัดของการใช้ Learner Lab ที่ไม่ได้ Access การทำงานหลายๆอย่าง เช่น การสร้าง Layer เพื่อใช้เก็บ Library ที่ต้องใช้ใน Lambda Function มีข้อจำกัดด้านขนาดของไฟล์ที่อัปโหลดขึ้นมา ห้ามเกิน 50MB ทำให้ไม่สามารถใช้ Library ใหญ่ๆ อย่างเช่น OpenCV ได้ ซึ่งอาจจะวางแผนในการแยกเป็น Layers ย่อยๆ ซึ่งอาจจะทำให้ในอนาคตอาจจะใช้ OpenCV ได้ หรือการเลือกใช้ AWS Lambda Container Image หรือให้ AWS Services อื่นๆ มาเป็นตัวช่วย
