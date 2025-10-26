@@ -37,7 +37,7 @@
 
 ### Assumption & Constraints: 
 **Technical Constraints**
-1) ต้องพัฒนาเป็น Web Application เพื่อแสดง Dashboard 
+1) ต้องพัฒนาเป็น Web Application เพื่อแสดง Dashboard บน cloud
 2) พัฒนาและปรับปรุง Model ด้วยภาษา Python และเก็บข้อมูลบนฐานข้อมูล
 
 **Project Constraints**
