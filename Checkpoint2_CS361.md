@@ -40,7 +40,8 @@
 2) จัดทำเป็น 2 Sprints โดย Sprint 1 เสร็จภายในวันที่ 19 กันยายน 2568 Sprint 2 เสร็จภายในวันที่ 26 ตุลาคม 2568
 
 **AWS Architecture (Checkpoint#2) ที่ได้ออกแบบเอาไว้**
-<img width="1521" height="639" alt="CS361cp2final" src="https://github.com/user-attachments/assets/87304ec7-bf2a-4a78-b836-555b599d75b0" />
+
+<img width="1521" height="579" alt="CS361cp2final" src="https://github.com/user-attachments/assets/87304ec7-bf2a-4a78-b836-555b599d75b0" />
 
 **S – Situation**
 - Performance Efficiency – กล้องและเซนเซอร์ที่ติดอยู่บนรถในปัจจุบัน ไม่ค่อยมีความแม่นยำมากนัก อาจจะจับคนได้ไม่ครบถ้วนตามความเป็นจริง
