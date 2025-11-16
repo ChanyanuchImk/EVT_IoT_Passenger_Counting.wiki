@@ -17,3 +17,4 @@
 ช่วงเวลาที่ดำเนินการคือ 24 สิงหาคม พ.ศ. 2568 ถึง 28 กันยายน พ.ศ. 2568
 
 AWS Architecture ที่ได้ออกแบบเอาไว้
+<img width="2944" height="930" alt="image" src="https://github.com/user-attachments/assets/74d05664-3093-4009-98e4-6f2ae79ee0d3" />
