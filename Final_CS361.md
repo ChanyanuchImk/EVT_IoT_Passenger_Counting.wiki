@@ -1,6 +1,6 @@
-**ชื่อโปรเจค EVT IoT Passenger Counting**
+**## ชื่อโปรเจค EVT IoT Passenger Counting**
 
-**รายชื่อสมาชิก**
+## **รายชื่อสมาชิก**
 
 ชัญญานุช อิ่มเกิด 6609650277 (ChanyanuchImk)
 
@@ -17,4 +17,4 @@
 ช่วงเวลาที่ดำเนินการคือ 24 สิงหาคม พ.ศ. 2568 ถึง 28 กันยายน พ.ศ. 2568
 
 AWS Architecture ที่ได้ออกแบบเอาไว้
-<img width="2944" height="930" alt="image" src="https://github.com/user-attachments/assets/74d05664-3093-4009-98e4-6f2ae79ee0d3" />
+<img width="815" height="257" alt="image" src="https://github.com/user-attachments/assets/30c17144-55b3-46cc-bdd6-378e4b1f91df" />
