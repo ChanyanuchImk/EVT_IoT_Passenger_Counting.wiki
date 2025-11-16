@@ -1,4 +1,4 @@
-** ชื่อโปรเจค EVT IoT Passenger Counting**
+**ชื่อโปรเจค EVT IoT Passenger Counting**
 
 **รายชื่อสมาชิก**
 
